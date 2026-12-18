@@ -326,15 +326,15 @@ private:
 
     struct TexCacheEntry
     {
-        u32 LastVariant; // very cheap way to make variant lookup faster
+        u32 LastVariant {}; // very cheap way to make variant lookup faster
 
-        u32 TextureRAMStart[2], TextureRAMSize[2];
-        u32 TexPalStart, TexPalSize;
-        u8 WidthLog2, HeightLog2;
-        TexArrayEntry Texture;
+        u32 TextureRAMStart[2] {}, TextureRAMSize[2] {};
+        u32 TexPalStart {}, TexPalSize {};
+        u8 WidthLog2 {}, HeightLog2 {};
+        TexArrayEntry Texture {};
 
-        u64 TextureHash[2];
-        u64 TexPalHash;
+        u64 TextureHash[2] {};
+        u64 TexPalHash {};
     };
     std::unordered_map<u64, TexCacheEntry> Cache;
 
@@ -343,7 +343,7 @@ private:
     std::vector<TexArrayEntry> FreeTextures[8][8];
     std::vector<OwningTexHandleT> TexArrays[8][8];
 
-    u32 DecodingBuffer[1024*1024];
+    u32 DecodingBuffer[1024*1024] {};
 };
 
 }

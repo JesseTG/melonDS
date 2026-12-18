@@ -152,13 +152,13 @@ private:
         float TextureLayer;
     };
 
-    int TileSize;
+    int TileSize {};
     static constexpr int CoarseTileCountX = 8;
-    int CoarseTileCountY;
-    int CoarseTileArea;
-    int CoarseTileW;
-    int CoarseTileH;
-    int ClearCoarseBinMaskLocalSize;
+    int CoarseTileCountY {};
+    int CoarseTileArea {};
+    int CoarseTileW {};
+    int CoarseTileH {};
+    int ClearCoarseBinMaskLocalSize {};
 
     static constexpr int BinStride = 2048/32;
     static constexpr int CoarseBinStride = BinStride/32;
@@ -213,11 +213,11 @@ private:
 
     OpenGL::TextureHandle Framebuffer {};
 
-    int ScreenWidth, ScreenHeight;
-    int TilesPerLine, TileLines;
+    int ScreenWidth {}, ScreenHeight {};
+    int TilesPerLine {}, TileLines {};
     int ScaleFactor = -1;
-    int MaxWorkTiles;
-    bool HiresCoordinates;
+    int MaxWorkTiles {};
+    bool HiresCoordinates {};
 
     int ShaderStepIdx = 0;
 
